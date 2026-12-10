@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>O que o Brasil sabe sobre abelhas, mel e terras raras? · Honey IntelligenceBR</title>
+<meta name="description" content="Levantamento rápido e anônimo da Honey IntelligenceBR sobre abelhas brasileiras, mel, terras raras e minerais críticos. Cerca de 10 minutos, com gabarito no final.">
+<meta property="og:title" content="O que o Brasil sabe sobre abelhas, mel e terras raras?">
+<meta property="og:description" content="Levantamento rápido e anônimo da Honey IntelligenceBR. No final, você confere o gabarito.">
+<meta name="theme-color" content="#121110">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 28 9v14L16 30 4 23V9z' fill='%23d4a72c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* =========================================================
+   CONFIGURAÇÃO VISUAL · Honey IntelligenceBR
+   preto da marca, dourado mel #d4a72c, Figtree
+   ========================================================= */
+:root{
+  color-scheme:dark;
+  --bg:#121110; --bg2:#1a1816; --card:#1f1c19; --line:#36312b; --line2:#4a433a;
+  --ink:#f3efe6; --mute:#a39e94; --soft:#cfc8bb;
+  --gold:#d4a72c; --gold2:#e9c45a; --goldbg:rgba(212,167,44,.12);
+  --ok:#7fbf7a; --bad:#e07a5f;
+  --r:14px;
+}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{
+  background:var(--bg);color:var(--ink);
+  font:17px/1.55 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;
+  min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;overflow-x:clip;
+  -webkit-font-smoothing:antialiased;
+}
+/* favos ao fundo */
+body::before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(900px 520px at 85% -10%,rgba(212,167,44,.16),transparent 60%),
+    radial-gradient(700px 500px at -10% 110%,rgba(212,167,44,.09),transparent 60%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 0 56 16v32L28 64 0 48V16zM28 64v33M0 16-28 0M56 16 84 0' fill='none' stroke='%23d4a72c' stroke-opacity='.07' stroke-width='1'/%3E%3C/svg%3E");
+}
+a{color:var(--gold2)}
+sup.br{font-size:.58em;color:var(--gold);font-weight:800;letter-spacing:.02em;margin-left:1px;vertical-align:super;line-height:0}
+
+/* ---------- topo ---------- */
+header{
+  position:sticky;top:0;z-index:5;
+  background:rgba(18,17,16,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid #2a2622;
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;
+  max-width:880px;margin:0 auto;padding:12px max(4vw,16px)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;letter-spacing:-.01em;white-space:nowrap}
+.brand svg{flex:none}
+.clock{
+  display:flex;align-items:center;gap:8px;
+  font-variant-numeric:tabular-nums;font-weight:700;font-size:15px;
+  padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--soft);
+  transition:border-color .3s,color .3s;
+}
+.clock.on{border-color:rgba(212,167,44,.5);color:var(--ink)}
+.clock .dot{width:8px;height:8px;border-radius:50%;background:var(--line2)}
+.clock.on .dot{background:var(--gold);animation:pulse 2s infinite}
+.clock small{font-weight:500;color:var(--mute);font-size:12px}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.progress{height:3px;background:#2a2622}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width .4s ease}
+
+/* ---------- conteúdo ---------- */
+main{flex:1;width:100%;max-width:760px;margin:0 auto;padding:clamp(24px,6vh,64px) max(4vw,16px) 40px}
+.screen{animation:in .35s ease both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.eyebrow{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;
+  color:var(--gold);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
+.eyebrow span+span{color:var(--mute);letter-spacing:.04em}
+h1{font-size:clamp(30px,5.6vw,46px);line-height:1.1;letter-spacing:-.02em;margin:0 0 18px;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(22px,3.6vw,29px);line-height:1.25;letter-spacing:-.01em;margin:0 0 8px;font-weight:700;text-wrap:balance}
+h1:focus,h2:focus{outline:none}
+.hint{color:var(--mute);font-size:15px;margin:0 0 22px}
+p{margin:0 0 14px}
+.lead{font-size:19px;color:var(--soft)}
+.card{background:rgba(31,28,25,.72);border:1px solid var(--line);border-radius:var(--r);padding:clamp(18px,3vw,26px)}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px}
+.chip{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:600;color:var(--soft);
+  border:1px solid var(--line);border-radius:999px;padding:6px 12px;background:var(--bg2)}
+.chip b{color:var(--gold)}
+
+/* opções */
+.opts{display:grid;gap:10px}
+.opt{
+  display:flex;align-items:center;gap:14px;width:100%;text-align:left;
+  font:inherit;font-size:16.5px;color:var(--ink);cursor:pointer;
+  background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:13px 16px;min-height:54px;
+  transition:border-color .15s,background .15s,transform .1s;
+}
+.opt:hover{border-color:var(--line2);background:#24211d}
+.opt:active{transform:scale(.995)}
+.opt:focus-visible,.lk:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.opt .k{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:7px;
+  border:1px solid var(--line2);font-size:13px;font-weight:700;color:var(--mute);transition:all .15s}
+.opt .box{flex:none;width:22px;height:22px;border-radius:6px;border:1.5px solid var(--line2);display:grid;place-items:center;transition:all .15s}
+.opt[aria-pressed="true"],.opt[aria-checked="true"]{border-color:var(--gold);background:var(--goldbg)}
+.opt[aria-pressed="true"] .k,.opt[aria-checked="true"] .k{background:var(--gold);border-color:var(--gold);color:#121110}
+.opt[aria-checked="true"] .box{background:var(--gold);border-color:var(--gold)}
+.opt[aria-checked="true"] .box::after{content:"";width:6px;height:11px;border:solid #121110;border-width:0 2.5px 2.5px 0;transform:translateY(-1px) rotate(45deg)}
+.opt[disabled]{opacity:.4;cursor:not-allowed}
+.cols2{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.counter{font-size:14px;color:var(--mute);margin:12px 2px 0}
+.counter b{color:var(--gold)}
+
+/* grades (Likert / V-F) */
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;color:var(--mute);
+  padding:12px 14px;border:1px dashed var(--line);border-radius:10px;margin:0 0 16px}
+.legend b{color:var(--soft)}
+.items{display:grid;gap:12px}
+.item{background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:15px 16px;transition:border-color .2s}
+.item.done{border-color:rgba(212,167,44,.4)}
+.item .st{margin:0 0 12px;font-size:16.5px}
+.item .st em{color:var(--gold);font-style:normal;font-weight:700;margin-right:6px}
+.lks{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.lks.tf{grid-template-columns:repeat(3,1fr)}
+.lk{font:inherit;font-weight:700;font-size:16px;color:var(--soft);cursor:pointer;
+  background:var(--bg2);border:1.5px solid var(--line);border-radius:9px;min-height:46px;padding:6px 4px;
+  transition:all .15s}
+.lks.tf .lk{font-size:15px}
+.lk:hover{border-color:var(--line2);color:var(--ink)}
+.lk[aria-checked="true"]{background:var(--gold);border-color:var(--gold);color:#121110}
+.ends{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;color:var(--mute);margin-top:7px}
+.chosen{font-size:13.5px;color:var(--gold);min-height:20px;margin-top:6px;font-weight:600}
+
+/* campos */
+select,input[type=text],textarea{
+  width:100%;font:inherit;font-size:17px;color:var(--ink);
+  background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:14px 16px;
+}
+select{appearance:none;-webkit-appearance:none;cursor:pointer;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23d4a72c' stroke-width='2'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 16px center;padding-right:44px}
+select option{background:#1f1c19}
+textarea{min-height:140px;resize:vertical}
+.words{display:grid;gap:10px}
+.words label{display:flex;align-items:center;gap:12px}
+.words label span{flex:none;width:28px;height:28px;border-radius:7px;background:var(--goldbg);color:var(--gold);display:grid;place-items:center;font-weight:800;font-size:14px}
+input::placeholder,textarea::placeholder{color:#6f695f}
+
+/* consentimento */
+.consent{display:flex;gap:14px;align-items:flex-start;cursor:pointer;margin-top:18px;
+  padding:16px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);font-weight:600}
+.consent input{appearance:none;-webkit-appearance:none;flex:none;width:24px;height:24px;margin:0;border-radius:6px;border:1.5px solid var(--line2);display:grid;place-items:center;cursor:pointer}
+.consent input:checked{background:var(--gold);border-color:var(--gold)}
+.consent input:checked::after{content:"";width:6px;height:12px;border:solid #121110;border-width:0 2.5px 2.5px 0;transform:translateY(-1px) rotate(45deg)}
+.consent:has(input:checked){border-color:var(--gold);background:var(--goldbg)}
+.fine{font-size:14.5px;color:var(--mute)}
+
+/* navegação */
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:28px}
+.btn{font:inherit;font-weight:700;font-size:16.5px;cursor:pointer;border-radius:999px;min-height:50px;padding:0 26px;
+  border:1.5px solid transparent;display:inline-flex;align-items:center;gap:10px;transition:all .15s;text-decoration:none}
+.btn.pri{background:var(--gold);color:#121110}
+.btn.pri:hover{background:var(--gold2)}
+.btn.pri:disabled{background:#3a352d;color:#7d766a;cursor:not-allowed}
+.btn.sec{background:transparent;color:var(--soft);border-color:var(--line)}
+.btn.sec:hover{border-color:var(--line2);color:var(--ink)}
+.btn.ghost{background:transparent;color:var(--mute);padding:0 10px}
+.btn.ghost:hover{color:var(--ink)}
+.enter{font-size:13px;color:var(--mute);font-weight:500}
+.enter kbd{font:inherit;font-weight:700;border:1px solid var(--line2);border-radius:5px;padding:1px 6px;color:var(--soft)}
+
+/* final */
+.score{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:22px 0 30px}
+.score .card{text-align:center}
+.score .n{font-size:38px;font-weight:800;color:var(--gold);line-height:1.1;font-variant-numeric:tabular-nums}
+.score .l{font-size:14px;color:var(--mute)}
+.gab{display:grid;gap:12px;margin:14px 0 30px}
+.gab .item{border-color:var(--line)}
+.gab .res{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin:0 0 8px;font-weight:700}
+.gab .ok{color:var(--ok)} .gab .bad{color:var(--bad)} .gab .ns{color:var(--mute)}
+.gab .exp{font-size:15px;color:var(--soft);margin:0}
+.status{font-size:14px;padding:10px 14px;border-radius:10px;margin:0 0 20px;display:none}
+.status.show{display:block}
+.status.warn{background:rgba(224,122,95,.1);border:1px solid rgba(224,122,95,.4);color:#f0b4a2}
+.status.okk{background:rgba(127,191,122,.08);border:1px solid rgba(127,191,122,.35);color:#b6dcb2}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+footer{text-align:center;font-size:13px;color:#6f695f;padding:10px 16px 26px}
+footer b{color:var(--mute);font-weight:700}
+
+@media (max-width:560px){
+  body{font-size:16px}
+  .brand .full{display:none}
+  .clock small{display:none}
+  .lk{min-height:48px}
+  .nav .enter{display:none}
+  .btn{padding:0 20px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <div class="brand">
+      <svg width="26" height="28" viewBox="0 0 32 34" aria-hidden="true"><path d="M16 1 30 9v16l-14 8-14-8V9z" fill="none" stroke="#d4a72c" stroke-width="2.2"/><path d="M16 9l7 4v8l-7 4-7-4v-8z" fill="#d4a72c"/></svg>
+      <span>Honey Intelligence<sup class="br">BR</sup></span>
+    </div>
+    <div class="clock" id="clock" role="timer" aria-live="off" title="Tempo de resposta">
+      <span class="dot"></span><small>tempo</small><span id="clockTxt">00:00</span>
+    </div>
+  </div>
+  <div class="progress" aria-hidden="true"><i id="prog"></i></div>
+</header>
+
+<main id="app" aria-live="polite"></main>
+
+<footer>Pesquisa da <b>Honey Intelligence<sup class="br">BR</sup></b> · Dra. Nandà Luccâs · respostas anônimas</footer>
+
+<script>
+/* =========================================================
+   CONFIGURAÇÃO · edite só este bloco
+   ========================================================= */
+const CONFIG = {
+  // Cole aqui a URL do App da Web do Google Apps Script (termina em /exec).
+  // Enquanto estiver vazia, o site funciona em MODO DE TESTE e não grava nada.
+  SCRIPT_URL: "https://script.google.com/macros/s/AKfycbweOLIwPUnkfoEp5ovTtTnG0jDnpTfP_ptR1AQ9ZntzryrT_nFnWBg8rvePIZJnrj9n6A/exec",
+
+  // E-mail de contato mostrado na tela de consentimento.
+  EMAIL: "honeyintelligencebr@gmail.com",
+
+  // Link do formulário SEPARADO para quem quer receber os resultados (deixe "" para esconder o botão).
+  LINK_CONTATO: "https://forms.gle/gZof3gC1aJRWmSSu9",
+
+  // Links por frente de coleta: use  ?f=A  (LinkedIn), ?f=B (Instagram), ?f=C (Informantes-chave), ?f=D (WhatsApp)
+  FONTES: { A: "LinkedIn", B: "Instagram", C: "Informantes-chave", D: "WhatsApp"  }
+};
+
+/* =========================================================
+   QUESTIONÁRIO
+   ========================================================= */
+const CONC = ["Discordo totalmente","Discordo","Nem concordo nem discordo","Concordo","Concordo totalmente"];
+const BLOCOS = { A:"Bloco A · Perfil", B:"Bloco B · Conhecimento", C:"Bloco C · Atitudes", D:"Bloco D · Práticas e interesse" };
+const UFS = ["Acre","Alagoas","Amapá","Amazonas","Bahia","Ceará","Distrito Federal","Espírito Santo","Goiás","Maranhão","Mato Grosso","Mato Grosso do Sul","Minas Gerais","Pará","Paraíba","Paraná","Pernambuco","Piauí","Rio de Janeiro","Rio Grande do Norte","Rio Grande do Sul","Rondônia","Roraima","Santa Catarina","São Paulo","Sergipe","Tocantins","Moro fora do Brasil"];
+
+const Q = [
+ {id:"p1",b:"A",t:"single",q:"Em qual setor você atua principalmente?",o:["Apicultura ou meliponicultura (produção)","Entreposto, beneficiamento ou comércio de mel e produtos das abelhas","Mineração, terras raras ou minerais críticos","Meio ambiente, biodiversidade ou consultoria ambiental","Agronegócio ou indústria de alimentos, cosméticos ou fármacos","Universidade, pesquisa ou ensino","Governo, órgão público ou regulação","Investimento, financiamento ou ESG","Associação, cooperativa, ONG ou terceiro setor","Outro setor","Não trabalho atualmente"]},
+ {id:"p2",b:"A",t:"single",q:"Qual é sua situação de trabalho hoje?",o:["Empregado(a) no setor privado","Servidor(a) público(a)","Empresário(a) ou sócio(a)","Autônomo(a), consultor(a) ou produtor(a) independente","Estudante","Aposentado(a)","Sem trabalho no momento"]},
+ {id:"p3",b:"A",t:"single",q:"Na sua organização, qual é o seu papel na contratação de serviços técnicos, ambientais ou de análise?",o:["Decido ou aprovo a contratação","Participo da decisão ou indico fornecedores","Uso os resultados, mas não participo da decisão","Não participo","Não se aplica"]},
+ {id:"p4",b:"A",t:"single",cols:true,q:"Qual é a sua idade?",o:["18 a 24 anos","25 a 34 anos","35 a 44 anos","45 a 54 anos","55 a 64 anos","65 anos ou mais"]},
+ {id:"p5",b:"A",t:"single",q:"Qual é o seu maior nível de escolaridade concluído?",o:["Ensino fundamental","Ensino médio","Curso técnico","Graduação","Especialização ou MBA","Mestrado","Doutorado ou pós-doutorado"]},
+ {id:"p6",b:"A",t:"single",q:"Qual é a renda mensal da sua família, somando todos os moradores?",o:["Até 2 salários mínimos","De 2 a 4 salários mínimos","De 4 a 10 salários mínimos","De 10 a 20 salários mínimos","Mais de 20 salários mínimos","Prefiro não informar"]},
+ {id:"p7",b:"A",t:"select",q:"Em qual estado você mora?",o:UFS},
+ {id:"p8",b:"A",t:"single",cols:true,q:"Com qual gênero você se identifica?",o:["Feminino","Masculino","Outro","Prefiro não informar"]},
+ {id:"p9",b:"A",t:"multi",q:"Qual é a sua relação com as abelhas?",h:"Marque todas que se aplicam.",o:["Crio abelhas Apis (africanizadas)","Crio abelhas nativas sem ferrão","Trabalho com produtos das abelhas (comércio, alimentos, cosméticos)","Pesquiso ou ensino sobre abelhas","Sou consumidor(a) de mel e outros produtos das abelhas","Não tenho relação direta com abelhas"],ex:["Não tenho relação direta com abelhas"]},
+ {id:"p10",b:"A",t:"single",q:"No município onde você mora ou trabalha existe atividade de mineração?",o:["Sim, em operação","Sim, em pesquisa ou projeto","Não","Não sei"]},
+
+ {id:"p11",b:"B",t:"grid",q:"Quanto você diria que sabe sobre cada tema?",scale:["Nada","Pouco","Razoavelmente","Bastante","Sou especialista"],
+  it:[["a","Elementos terras raras (ETR)"],["b","Minerais críticos e estratégicos"],["c","Abelhas nativas sem ferrão"],["d","Mel, própolis, pólen e cera"],["e","Rastreabilidade e comprovação de origem de alimentos"],["f","Monitoramento ambiental com organismos vivos (bioindicadores)"]]},
+ {id:"p12",b:"B",t:"tf",q:"Para cada afirmação, marque Verdadeiro, Falso ou Não sei.",h:"Se não souber, marque “Não sei”: é melhor que chutar. O gabarito aparece no final.",
+  it:[
+   ["a","“Terras raras” é o nome de um grupo de 17 elementos químicos.","V","São os 15 lantanídeos (do lantânio ao lutécio) mais o escândio e o ítrio."],
+   ["b","Os elementos terras raras são extremamente escassos na crosta terrestre.","F","Apesar do nome, são relativamente abundantes. O difícil é encontrá-los concentrados e separá-los uns dos outros."],
+   ["c","O Brasil está entre os países com as maiores reservas de terras raras do mundo.","V","O Brasil tem a 2ª maior reserva conhecida do mundo, segundo a ANM (Sumário Mineral 2026)."],
+   ["d","Ímãs de carros elétricos e de turbinas eólicas usam terras raras.","V","Os ímãs permanentes mais potentes usam neodímio e praseodímio, às vezes com disprósio e térbio."],
+   ["e","O Brasil tem mais de 200 espécies de abelhas sem ferrão.","V","São cerca de 244 espécies descritas no país, como jataí, mandaçaia, uruçu e tiúba."],
+   ["f","A abelha Apis mellifera é nativa do Brasil.","F","Ela foi trazida da Europa no século XIX. A abelha africanizada surgiu do cruzamento com abelhas africanas introduzidas em 1956."],
+   ["g","A composição química do mel pode revelar a região de onde ele veio.","V","Os elementos químicos do solo e das plantas passam para o mel e formam uma assinatura de origem."],
+   ["h","Abelhas e seus produtos podem indicar a presença de metais no ambiente.","V","As abelhas visitam uma grande área e acumulam o que circula nela. Por isso são usadas como biomonitoras."]
+  ]},
+
+ {id:"p13",b:"C",t:"grid",q:"Mel e origem",h:"Quanto você concorda com cada afirmação?",scale:CONC,
+  it:[["a","A adulteração de mel é um problema frequente no Brasil."],["b","Eu pagaria mais por um mel com origem comprovada por análise de laboratório."],["c","Selos de origem, como a Indicação Geográfica, aumentam minha confiança em um produto."],["d","O mel de abelhas sem ferrão deveria ter padrões de qualidade próprios, diferentes dos do mel de Apis."]]},
+ {id:"p14",b:"C",t:"grid",q:"Mineração e território",h:"Quanto você concorda com cada afirmação?",scale:CONC,
+  it:[["a","Minerais críticos, como as terras raras, são essenciais para a transição energética."],["b","Confio nas empresas de mineração para proteger o meio ambiente."],["c","As comunidades próximas às minas recebem uma parte justa dos benefícios."],["d","As empresas de mineração ouvem as comunidades antes de tomar decisões."],["e","Os órgãos públicos fiscalizam adequadamente a mineração."]]},
+ {id:"p15",b:"C",t:"grid",q:"Abelhas como inteligência territorial",h:"Quanto você concorda com cada afirmação?",scale:CONC,
+  it:[["a","Abelhas podem ser usadas para monitorar a qualidade do ambiente."],["b","Dados ambientais produzidos por uma equipe independente são mais confiáveis que os produzidos pela própria empresa."],["c","Eu apoiaria projetos de meliponicultura com comunidades em áreas de mineração."],["d","Gerar renda com mel para as comunidades do entorno é uma boa forma de a mineração deixar um legado."]]},
+ {id:"p16",b:"C",t:"single",q:"Antes desta pesquisa, você sabia que é possível encontrar terras raras no mel?",o:["Sim, sabia","Já tinha ouvido falar","Não sabia"]},
+
+ {id:"p17",b:"D",t:"single",q:"Com que frequência você consome mel ou outros produtos das abelhas?",o:["Todos os dias","Toda semana","Todo mês","Raramente","Nunca"]},
+ {id:"p18",b:"D",t:"multi",max:3,q:"Na hora de comprar mel, o que mais pesa na sua escolha?",h:"Escolha até 3 opções.",o:["Preço","Marca","Região de origem","Espécie da abelha","Selo de inspeção (SIF, SIE, SIM)","Certificação orgânica","Comprar direto do produtor","Sabor, cor ou textura","Laudo de análise","Não compro mel"],ex:["Não compro mel"],cols:true},
+ {id:"p19",b:"D",t:"grid",q:"Qual é o seu interesse em cada um destes temas?",scale:["Nenhum interesse","","","","Muito interesse"],ends:true,
+  it:[["a","Comprovação de origem e autenticidade do mel e de outros produtos das abelhas"],["b","Monitoramento ambiental com abelhas em áreas de mineração"],["c","Projetos socioambientais com meliponicultura"],["d","Cursos e e-books sobre a química do mel e a rastreabilidade"],["e","Palestras e eventos sobre abelhas e terras raras"]]},
+ {id:"p20",b:"D",t:"multi",max:3,cols:true,q:"Em que formato você prefere aprender sobre esses temas?",h:"Escolha até 3 opções.",o:["E-book","Minicurso gravado","Curso ao vivo online","Live ou webinar","Posts e carrosséis","Vídeos curtos","Newsletter","Relatório técnico","Evento presencial","Consultoria individual"]},
+ {id:"p21",b:"D",t:"multi",max:3,cols:true,q:"Onde você costuma se informar sobre esses temas?",h:"Escolha até 3 opções.",o:["LinkedIn","Instagram","YouTube","Grupos de WhatsApp ou Telegram","Imprensa","Artigos científicos","Congressos e feiras","Associações e cooperativas","Órgãos públicos (Embrapa, MAPA, ANM etc.)","Colegas de trabalho"]},
+ {id:"p22",b:"D",t:"single",q:"Quanto você investiria em um curso online sobre a química e a rastreabilidade do mel?",o:["Apenas conteúdo gratuito","Até R$ 50","De R$ 51 a R$ 150","De R$ 151 a R$ 500","Mais de R$ 500"]},
+ {id:"p23",b:"D",t:"single",q:"Nos próximos 12 meses, sua organização consideraria contratar um serviço de rastreabilidade ou de monitoramento ambiental com abelhas?",o:["Sim, muito provável","Talvez","Pouco provável","Não","Não se aplica"]},
+ {id:"p24",b:"D",t:"words",q:"Escreva as três primeiras palavras que vêm à sua cabeça quando você lê: “abelhas e mineração”.",h:"Uma palavra em cada campo, sem pensar muito."},
+ {id:"p25",b:"D",t:"text",opt:true,q:"Quer deixar algum comentário ou sugestão?",h:"Opcional. Pode pular se preferir."}
+];
+
+/* =========================================================
+   ESTADO
+   ========================================================= */
+const $ = (s,el=document)=>el.querySelector(s);
+const app = $("#app");
+const A = {};                 // respostas
+const tQ = {};                // segundos por pergunta
+let idx = -1;                 // -1 = boas-vindas; 0..24 = perguntas; 25 = final
+let t0 = null, tEnd = null, tick = null, qStart = null, sent = false;
+const P12 = Q.find(q=>q.id==="p12");
+const ordemP12 = shuffle(P12.it.map(i=>i[0]));
+const params = new URLSearchParams(location.search);
+const fCode = (params.get("f")||"").toUpperCase();
+const fonte = CONFIG.FONTES[fCode] || (fCode ? "Outro ("+fCode+")" : "Link direto");
+const rid = (crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36)+Math.random().toString(36).slice(2)).slice(0,13);
+
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function el(tag,attrs={},...kids){const e=document.createElement(tag);for(const[k,v]of Object.entries(attrs)){if(k==="class")e.className=v;else if(k==="html")e.innerHTML=v;else if(k.startsWith("on"))e.addEventListener(k.slice(2),v);else if(v!==false&&v!=null)e.setAttribute(k,v===true?"":v)}for(const k of kids.flat()){if(k==null)continue;e.append(k.nodeType?k:document.createTextNode(k))}return e}
+const LET = "ABCDEFGHIJKLMNOP";
+const fmt = s=>{s=Math.max(0,Math.round(s));const m=Math.floor(s/60),r=s%60;return String(m).padStart(2,"0")+":"+String(r).padStart(2,"0")};
+const fmtLong = s=>{s=Math.round(s);const m=Math.floor(s/60),r=s%60;return (m?m+" min ":"")+r+" s"};
+const local = d=>{const p=n=>String(n).padStart(2,"0");return d.getFullYear()+"-"+p(d.getMonth()+1)+"-"+p(d.getDate())+" "+p(d.getHours())+":"+p(d.getMinutes())+":"+p(d.getSeconds())};
+
+/* ---------- relógio ---------- */
+function startClock(){
+  if(t0) return;
+  t0 = new Date();
+  $("#clock").classList.add("on");
+  tick = setInterval(()=>{ $("#clockTxt").textContent = fmt((Date.now()-t0)/1000) },1000);
+}
+function stopClock(){
+  clearInterval(tick); tEnd = new Date();
+  $("#clockTxt").textContent = fmt((tEnd-t0)/1000);
+  $("#clock").classList.remove("on");
+}
+function logTime(){ if(qStart && idx>=0 && idx<Q.length){ const id=Q[idx].id; tQ[id]=(tQ[id]||0)+(Date.now()-qStart)/1000 } }
+
+/* ---------- validação ---------- */
+function answered(q){
+  const v=A[q.id];
+  switch(q.t){
+    case "single": case "select": return !!v;
+    case "multi": return Array.isArray(v)&&v.length>0;
+    case "grid": case "tf": return v && q.it.every(i=>v[i[0]]!=null);
+    case "words": return Array.isArray(v)&&v.length===3&&v.every(w=>w&&w.trim());
+    case "text": return true;
+  }
+}
+
+/* ---------- navegação ---------- */
+function go(n){
+  logTime();
+  idx = n;
+  qStart = Date.now();
+  const pct = idx<0?0: idx>=Q.length?100: Math.round(idx/Q.length*100);
+  $("#prog").style.width = pct+"%";
+  if(idx<0) renderWelcome(); else if(idx>=Q.length) finish(); else renderQ(Q[idx]);
+  window.scrollTo({top:0,behavior:"smooth"});
+  const f = app.querySelector("h1,h2"); if(f){f.setAttribute("tabindex","-1"); f.focus({preventScroll:true})}
+}
+function next(){ if(idx<Q.length && answered(Q[idx])) go(idx+1) }
+function back(){ if(idx>0) go(idx-1); }
+
+/* =========================================================
+   TELAS
+   ========================================================= */
+function renderWelcome(){
+  const ok = el("input",{type:"checkbox",id:"agree"});
+  const startBtn = el("button",{class:"btn pri",disabled:true,onclick:()=>{ startClock(); go(0) }},"Começar ","→");
+  ok.addEventListener("change",()=>{ startBtn.disabled=!ok.checked });
+  app.replaceChildren(el("section",{class:"screen"},
+    el("div",{class:"eyebrow"},el("span",{},"Levantamento 2026")),
+    el("h1",{},"O que o Brasil sabe sobre abelhas, mel e terras raras?"),
+    el("p",{class:"lead"},"Esta pesquisa é conduzida pela Dra. Nandà Luccâs (Honey Intelligence",el("sup",{class:"br"},"BR"),") para entender o que profissionais e consumidores sabem sobre abelhas brasileiras, seus produtos, terras raras e minerais críticos."),
+    el("div",{class:"meta"},
+      el("span",{class:"chip"},el("b",{},"25")," perguntas"),
+      el("span",{class:"chip"},"cerca de ",el("b",{},"10 min")),
+      el("span",{class:"chip"},"anônima"),
+      el("span",{class:"chip"},"gabarito no final")),
+    el("div",{class:"card"},
+      el("p",{},"A participação é voluntária e anônima: não pedimos nome, e-mail nem dados que identifiquem você. Você pode parar a qualquer momento. As respostas serão analisadas em conjunto e poderão ser divulgadas em relatórios e publicações, sempre de forma agregada."),
+      el("p",{},"Não há respostas certas ou erradas, exceto no pequeno quiz, cujo gabarito aparece no final. O relógio no alto da tela começa quando você clicar em “Começar” e mede quanto tempo o questionário leva."),
+      el("p",{class:"fine",style:"margin:0"},"Dúvidas: ",el("a",{href:"mailto:"+CONFIG.EMAIL},CONFIG.EMAIL))),
+    el("label",{class:"consent",for:"agree"},ok,el("span",{},"Tenho 18 anos ou mais e concordo em participar.")),
+    el("div",{class:"nav"},el("span"),startBtn),
+    el("div",{class:"hp","aria-hidden":"true"},el("input",{type:"text",id:"website",tabindex:"-1",autocomplete:"off"}))
+  ));
+}
+
+function header(q){
+  const n = idx+1;
+  return [
+    el("div",{class:"eyebrow"},el("span",{},BLOCOS[q.b]),el("span",{},"Pergunta "+n+" de "+Q.length)),
+    el("h2",{},q.q),
+    q.h ? el("p",{class:"hint"},q.h) : el("div",{style:"height:14px"})
+  ];
+}
+
+function navBar(q){
+  const can = answered(q);
+  const nb = el("button",{class:"btn pri",id:"nextBtn",disabled:!can,onclick:next}, idx===Q.length-1?"Enviar respostas":"Continuar"," →");
+  return el("div",{class:"nav"},
+    idx>0 ? el("button",{class:"btn ghost",onclick:back},"← Voltar") : el("span"),
+    el("div",{style:"display:flex;align-items:center;gap:14px"},
+      el("span",{class:"enter"},"ou tecle ",el("kbd",{},"Enter")), nb));
+}
+function refresh(q){ const b=$("#nextBtn"); if(b) b.disabled=!answered(q) }
+
+function renderQ(q){
+  let body;
+  if(q.t==="single") body = single(q);
+  else if(q.t==="multi") body = multi(q);
+  else if(q.t==="select") body = selectQ(q);
+  else if(q.t==="grid") body = grid(q);
+  else if(q.t==="tf") body = tf(q);
+  else if(q.t==="words") body = words(q);
+  else if(q.t==="text") body = textQ(q);
+  app.replaceChildren(el("section",{class:"screen"},...header(q),body,navBar(q)));
+}
+
+function single(q){
+  const box = el("div",{class:"opts"+(q.cols?" cols2":""),role:"radiogroup"});
+  q.o.forEach((o,i)=>{
+    const b = el("button",{type:"button",class:"opt","aria-pressed":A[q.id]===o?"true":"false","data-k":LET[i]},
+      el("span",{class:"k"},LET[i]), el("span",{},o));
+    b.onclick = ()=>{
+      A[q.id]=o;
+      box.querySelectorAll(".opt").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
+      refresh(q);
+      clearTimeout(single.t); single.t=setTimeout(()=>{ if(Q[idx]===q) next() },380);
+    };
+    box.append(b);
+  });
+  return box;
+}
+
+function multi(q){
+  if(!Array.isArray(A[q.id])) A[q.id]=[];
+  const sel = A[q.id];
+  const box = el("div",{class:"opts"+(q.cols?" cols2":"")});
+  const cnt = q.max ? el("p",{class:"counter"}) : null;
+  const paint = ()=>{
+    box.querySelectorAll(".opt").forEach(b=>{
+      const o=b.dataset.v, on=sel.includes(o);
+      b.setAttribute("aria-checked",on?"true":"false");
+      b.disabled = !on && q.max && sel.length>=q.max;
+    });
+    if(cnt){ cnt.replaceChildren("Selecionadas: ",el("b",{},sel.length+" de "+q.max)) }
+    refresh(q);
+  };
+  q.o.forEach((o,i)=>{
+    const b = el("button",{type:"button",class:"opt",role:"checkbox","data-v":o,"data-k":LET[i]},el("span",{class:"box"}),el("span",{},o));
+    b.onclick = ()=>{
+      const k = sel.indexOf(o);
+      if(k>=0) sel.splice(k,1);
+      else{
+        if(q.ex && q.ex.includes(o)) sel.length=0;
+        else if(q.ex) for(const e of q.ex){const j=sel.indexOf(e); if(j>=0) sel.splice(j,1)}
+        if(!q.max || sel.length<q.max) sel.push(o);
+      }
+      paint();
+    };
+    box.append(b);
+  });
+  setTimeout(paint);
+  return el("div",{},box,cnt);
+}
+
+function selectQ(q){
+  const s = el("select",{"aria-label":q.q},el("option",{value:""},"Selecione o estado…"),...q.o.map(o=>el("option",{value:o},o)));
+  s.value = A[q.id]||"";
+  s.onchange = ()=>{ A[q.id]=s.value||undefined; refresh(q) };
+  return s;
+}
+
+function scaleLegend(q){
+  if(q.ends) return el("div",{class:"legend"},el("span",{},el("b",{},"1")," = "+q.scale[0]),el("span",{},el("b",{},"5")," = "+q.scale[4]));
+  return el("div",{class:"legend"},...q.scale.map((s,i)=>el("span",{},el("b",{},String(i+1))," "+s)));
+}
+
+function grid(q){
+  if(!A[q.id]) A[q.id]={};
+  const v = A[q.id];
+  const items = el("div",{class:"items"});
+  q.it.forEach(([k,txt])=>{
+    const ch = el("div",{class:"chosen"});
+    const row = el("div",{class:"lks",role:"radiogroup","aria-label":txt});
+    const card = el("div",{class:"item"},el("p",{class:"st"},el("em",{},k+")"),txt),row,
+      el("div",{class:"ends"},el("span",{},"1 · "+q.scale[0]),el("span",{},"5 · "+q.scale[4])),ch);
+    const paint=()=>{
+      row.querySelectorAll(".lk").forEach(b=>b.setAttribute("aria-checked",+b.dataset.n===v[k]?"true":"false"));
+      card.classList.toggle("done",v[k]!=null);
+      ch.textContent = v[k]!=null && q.scale[v[k]-1] ? v[k]+" · "+q.scale[v[k]-1] : (v[k]!=null?String(v[k]):"");
+    };
+    for(let n=1;n<=5;n++){
+      const b = el("button",{type:"button",class:"lk",role:"radio","data-n":n,"aria-label":n+(q.scale[n-1]?" – "+q.scale[n-1]:"")},String(n));
+      b.onclick=()=>{ v[k]=n; paint(); refresh(q); nudge(card) };
+      row.append(b);
+    }
+    paint();
+    items.append(card);
+  });
+  return el("div",{},scaleLegend(q),items);
+}
+
+function tf(q){
+  if(!A[q.id]) A[q.id]={};
+  const v = A[q.id];
+  const items = el("div",{class:"items"});
+  const labels = ["Verdadeiro","Falso","Não sei"];
+  ordemP12.forEach((k,pos)=>{
+    const it = q.it.find(i=>i[0]===k);
+    const row = el("div",{class:"lks tf",role:"radiogroup","aria-label":it[1]});
+    const card = el("div",{class:"item"},el("p",{class:"st"},el("em",{},(pos+1)+"."),it[1]),row);
+    const paint=()=>{ row.querySelectorAll(".lk").forEach(b=>b.setAttribute("aria-checked",b.dataset.v===v[k]?"true":"false")); card.classList.toggle("done",v[k]!=null) };
+    labels.forEach(l=>{
+      const b = el("button",{type:"button",class:"lk",role:"radio","data-v":l},l);
+      b.onclick=()=>{ v[k]=l; paint(); refresh(q); nudge(card) };
+      row.append(b);
+    });
+    paint();
+    items.append(card);
+  });
+  return items;
+}
+
+/* rola suavemente para o próximo item sem resposta */
+function nudge(card){
+  const nextCard = card.nextElementSibling;
+  if(nextCard && !nextCard.classList.contains("done")){
+    const r = nextCard.getBoundingClientRect();
+    if(r.bottom > innerHeight-20) window.scrollBy({top:r.top-120,behavior:"smooth"});
+  }else if(!nextCard){
+    const b=$("#nextBtn"); if(b && !b.disabled){ const r=b.getBoundingClientRect(); if(r.bottom>innerHeight) b.scrollIntoView({behavior:"smooth",block:"center"}) }
+  }
+}
+
+function words(q){
+  if(!Array.isArray(A[q.id])) A[q.id]=["","",""];
+  const v = A[q.id];
+  const wrap = el("div",{class:"words"});
+  [0,1,2].forEach(i=>{
+    const inp = el("input",{type:"text",maxlength:"40",autocomplete:"off",placeholder:(i+1)+"ª palavra","aria-label":(i+1)+"ª palavra"});
+    inp.value = v[i]||"";
+    inp.oninput = ()=>{ v[i]=inp.value; refresh(q) };
+    wrap.append(el("label",{},el("span",{},String(i+1)),inp));
+  });
+  setTimeout(()=>{ const f=wrap.querySelector("input"); if(f && matchMedia("(hover:hover)").matches) f.focus() },50);
+  return wrap;
+}
+
+function textQ(q){
+  const ta = el("textarea",{maxlength:"2000",placeholder:"Escreva aqui (opcional)","aria-label":q.q});
+  ta.value = A[q.id]||"";
+  ta.oninput = ()=>{ A[q.id]=ta.value };
+  return ta;
+}
+
+/* teclado: Enter avança; letras escolhem opção */
+document.addEventListener("keydown",e=>{
+  if(idx<0||idx>=Q.length) return;
+  const tag = (e.target.tagName||"").toLowerCase();
+  if(e.key==="Enter" && tag!=="textarea" && tag!=="button"){ e.preventDefault(); next(); return }
+  if(tag==="input"||tag==="textarea"||tag==="select"||e.ctrlKey||e.metaKey||e.altKey) return;
+  const q = Q[idx];
+  if((q.t==="single"||q.t==="multi") && /^[a-p]$/i.test(e.key)){
+    const b = app.querySelector('.opt[data-k="'+e.key.toUpperCase()+'"]');
+    if(b && !b.disabled){ e.preventDefault(); b.click() }
+  }
+});
+
+/* aviso ao fechar no meio */
+addEventListener("beforeunload",e=>{ if(t0 && !sent){ e.preventDefault(); e.returnValue="" } });
+
+/* =========================================================
+   ENVIO
+   ========================================================= */
+function payload(){
+  const dur = (tEnd-t0)/1000;
+  const blocos = {A:0,B:0,C:0,D:0};
+  for(const q of Q) blocos[q.b] += tQ[q.id]||0;
+  const d = {
+    id_resposta: rid,
+    fonte: fonte,
+    inicio: local(t0),
+    fim: local(tEnd),
+    duracao_seg: Math.round(dur),
+    duracao_texto: fmtLong(dur),
+    tempo_bloco_A_seg: Math.round(blocos.A),
+    tempo_bloco_B_seg: Math.round(blocos.B),
+    tempo_bloco_C_seg: Math.round(blocos.C),
+    tempo_bloco_D_seg: Math.round(blocos.D),
+    dispositivo: matchMedia("(pointer:coarse)").matches ? "celular/tablet" : "computador",
+    consentimento: "sim"
+  };
+  let acertos=0, naosei=0;
+  for(const q of Q){
+    const v = A[q.id];
+    if(q.t==="single"||q.t==="select") d[q.id]=v||"";
+    else if(q.t==="multi") d[q.id]=(v||[]).join("; ");
+    else if(q.t==="grid") q.it.forEach(([k])=>d[q.id+k]=v?v[k]:"");
+    else if(q.t==="tf"){
+      q.it.forEach(([k,,gab])=>{
+        const r=v?v[k]:""; d[q.id+k]=r;
+        if(r==="Não sei") naosei++;
+        else if((r==="Verdadeiro"&&gab==="V")||(r==="Falso"&&gab==="F")) acertos++;
+      });
+      d.p12_acertos=acertos; d.p12_nao_sei=naosei; d.p12_ordem=ordemP12.join("");
+    }
+    else if(q.t==="words") [0,1,2].forEach(i=>d["p24_"+(i+1)]=((v||[])[i]||"").trim());
+    else if(q.t==="text") d[q.id]=(v||"").trim();
+  }
+  d.tempos_por_pergunta = JSON.stringify(Object.fromEntries(Q.map(q=>[q.id,Math.round(tQ[q.id]||0)])));
+  return d;
+}
+
+async function send(data){
+  if(!CONFIG.SCRIPT_URL) return "teste";
+  const body = JSON.stringify(data);
+  try{
+    const r = await fetch(CONFIG.SCRIPT_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body,redirect:"follow"});
+    const j = await r.json().catch(()=>({ok:r.ok}));
+    if(j.ok) return "ok";
+    throw new Error("resposta inesperada");
+  }catch(err){
+    // segunda tentativa sem CORS (não dá para confirmar, mas costuma gravar)
+    try{
+      await fetch(CONFIG.SCRIPT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body});
+      return "provavel";
+    }catch(e2){
+      try{ localStorage.setItem("hi_pendente_"+data.id_resposta, body) }catch(e3){}
+      return "falha";
+    }
+  }
+}
+
+/* reenvia respostas que ficaram pendentes neste aparelho */
+(function retryPending(){
+  if(!CONFIG.SCRIPT_URL) return;
+  try{
+    for(let i=localStorage.length-1;i>=0;i--){
+      const k=localStorage.key(i);
+      if(k && k.startsWith("hi_pendente_")){
+        const body=localStorage.getItem(k);
+        fetch(CONFIG.SCRIPT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body})
+          .then(()=>{ try{localStorage.removeItem(k)}catch(e){} }).catch(()=>{});
+      }
+    }
+  }catch(e){}
+})();
+
+/* =========================================================
+   TELA FINAL
+   ========================================================= */
+async function finish(){
+  stopClock();
+  const data = payload();
+  app.replaceChildren(el("section",{class:"screen",style:"text-align:center;padding:60px 0"},
+    el("h2",{},"Enviando suas respostas…"),el("p",{class:"hint"},"Só um instante.")));
+  const bot = ($("#website")||{}).value;
+  const st = bot ? "ok" : await send(data);
+  sent = true;
+  renderFinal(data, st);
+}
+
+function renderFinal(data, st){
+  const msg = {
+    ok:["okk","Respostas registradas com sucesso. Obrigada!"],
+    provavel:["okk","Respostas enviadas. Obrigada!"],
+    teste:["warn","Modo de teste: a URL da planilha ainda não foi configurada, então nada foi gravado."],
+    falha:["warn","Não conseguimos confirmar o envio agora (talvez a conexão tenha caído). Suas respostas ficaram guardadas neste aparelho e serão reenviadas quando você abrir esta página de novo."]
+  }[st];
+  const v = A.p12||{};
+  const gab = el("div",{class:"gab"});
+  P12.it.forEach(([k,txt,g,exp],i)=>{
+    const r = v[k];
+    const certo = (r==="Verdadeiro"&&g==="V")||(r==="Falso"&&g==="F");
+    const cls = r==="Não sei" ? "ns" : certo ? "ok" : "bad";
+    const tag = r==="Não sei" ? "Você marcou: Não sei" : (certo?"✓ Você acertou":"✗ Você marcou: "+r);
+    gab.append(el("div",{class:"item"},
+      el("p",{class:"st"},el("em",{},(i+1)+"."),txt),
+      el("p",{class:"res"},el("span",{class:"ok"},"Resposta: "+(g==="V"?"Verdadeiro":"Falso")),el("span",{class:cls},tag)),
+      el("p",{class:"exp"},exp)));
+  });
+
+  const shareUrl = location.origin + location.pathname;
+  const shareBtn = el("button",{class:"btn sec",onclick:async()=>{
+    const txt="Você sabe o que abelhas, mel e terras raras têm em comum? Responda e confira o gabarito:";
+    try{ if(navigator.share){ await navigator.share({title:document.title,text:txt,url:shareUrl}); return } }catch(e){ return }
+    try{ await navigator.clipboard.writeText(txt+" "+shareUrl); shareBtn.textContent="Link copiado ✓" }catch(e){ prompt("Copie o link:",shareUrl) }
+  }},"Compartilhar a pesquisa");
+
+  app.replaceChildren(el("section",{class:"screen"},
+    el("div",{class:"eyebrow"},el("span",{},"Pesquisa concluída")),
+    el("h1",{},"Obrigada por participar!"),
+    el("p",{class:`status show ${msg[0]}`},msg[1]),
+    el("div",{class:"score"},
+      el("div",{class:"card"},el("div",{class:"n"},fmt(data.duracao_seg)),el("div",{class:"l"},"seu tempo de resposta ("+fmtLong(data.duracao_seg)+")")),
+      el("div",{class:"card"},el("div",{class:"n"},data.p12_acertos+"/8"),el("div",{class:"l"},"acertos no quiz"))),
+    el("h2",{},"Gabarito do quiz"),
+    el("p",{class:"hint"},"Veja as respostas com uma explicação curta."),
+    gab,
+    el("div",{class:"card",style:"margin-bottom:22px"},
+      el("p",{style:"margin:0 0 6px;font-weight:700"},"Quer receber os resultados?"),
+      el("p",{class:"fine",style:"margin:0"}, CONFIG.LINK_CONTATO
+        ? "Deixe seu e-mail em um formulário separado. Ele não tem ligação com as suas respostas, que continuam anônimas."
+        : "Os resultados serão divulgados nos perfis da Honey IntelligenceBR. Para falar com a pesquisadora: "+CONFIG.EMAIL)),
+    el("div",{class:"actions"},
+      CONFIG.LINK_CONTATO ? el("a",{class:"btn pri",href:CONFIG.LINK_CONTATO,target:"_blank",rel:"noopener"},"Quero receber os resultados →") : null,
+      shareBtn)
+  ));
+  $("#prog").style.width="100%";
+  window.scrollTo({top:0});
+}
+
+go(-1);
+</script>
+</body>
+</html>
